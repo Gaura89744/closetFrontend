@@ -5,6 +5,9 @@
     "scheme": "smartaiwardrobe",
     "version": "1.0.0",
     "platforms": ["ios", "android", "web"],
+    "web": {
+      "output": "single"
+    },
     "plugins": ["expo-router", "expo-secure-store"],
     "icon": "./assets/images/app-icon.png",
     "android": {

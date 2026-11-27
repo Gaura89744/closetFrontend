@@ -22,8 +22,7 @@ const getSharedContent = async (token) => {
 
 // Builds the public API link using the existing Axios base URL.
 const getShareUrl = (token) => {
-  const baseURL = api.defaults.baseURL.replace(/\/$/, "");
-  return `${baseURL}/shares/${token}`;
+  return `https://closetwardrobe.vercel.app/share/${token}`;
 };
 
 const shareService = {
